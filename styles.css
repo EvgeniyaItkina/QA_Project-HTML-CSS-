@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.box {
+    background: rgb(176, 188, 200);
+    width: 90%;
+    margin: auto;
+}
+
+.container {
+    width: 100%;
+    margin: auto;
+}
+
+
+.titel {
+    font-size: 40px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    background: #000;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main_picture {
+    width: 500px;
+    height: 500px;
+    border: 2px solid black;
+    display: block;
+    margin: auto;
+
+}
+
+h3 {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.main_text {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    display: block;
+    width: 500px;
+    margin: auto;
+    padding: 10px;
+}
+
+.secondary_container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+.card {
+    width: 250px;
+    border: 2px solid black;
+    margin: 20px;
+    padding: 10px;
+    background: white;
+}
+
+.second_picture {
+    width: 100%;
+    display: block;
+    margin: auto;
+    margin-bottom: 10px;
+}
